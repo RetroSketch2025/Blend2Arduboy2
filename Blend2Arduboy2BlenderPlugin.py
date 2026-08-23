@@ -172,7 +172,7 @@ class VIEW3D_PT_ArduboyPanel(bpy.types.Panel):
         box2.prop(scene, "arduboy_scale", text="Model Scale")
         
         layout.separator()
-        layout.operator("object.arduboy_convert", text="⚡ Convert Active 3D Scene", icon='PLAY')
+        layout.operator("object.arduboy_convert", text="Convert Active 3D Scene", icon='PLAY')
 
 def register():
     bpy.utils.register_class(OBJECT_OT_ArduboyConvert)
