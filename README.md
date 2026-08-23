@@ -1,5 +1,5 @@
 
-                    BLEND2ARDUBOY2 EXPORTER TOOL (v2.2)
+# BLEND2ARDUBOY2 EXPORTER TOOL (v2.2)
 
 [DESCRIPTION]
 Blend2Arduboy2 is a lightweight, high-performance Blender Add-on engineered 
